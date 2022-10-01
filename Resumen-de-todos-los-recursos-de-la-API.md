@@ -1,5 +1,7 @@
 Esta referencia de la API está organizada según el tipo de recurso REST. Cada recurso tiene una o varias representaciones de datos y uno o varios métodos HTTP.
 
+> NOTA: Esta página todavía está incompleta y no ha sido revisada a fondo, por lo que su contenido debe ser tomado con cierto escepticismo y como una guía general por el momento, en vez de una referencia definitiva de la API.
+
 ## Usuarios
 
 Para más detalles sobre `Usuarios`, ve a la página de referencia de [Usuarios]().
